@@ -1,0 +1,20 @@
+This project is an IoT-based solution for continuous monitoring of patient health parameters such as heart rate, temperature, and oxygen levels using sensors and microcontrollers.
+🎯 Objectives
+Collect real-time health data from sensors
+Transmit data to cloud/mobile dashboard
+Trigger alerts during abnormal readings
+Help in remote patient monitoring
+🛠️ Tech Stack
+Arduino / NodeMCU / ESP32 (as applicable)
+IoT Sensors (Heart rate, Temperature, SpO2)
+Cloud platform (ThingSpeak / Firebase)
+Embedded C / Python
+Dashboard visualization
+🔍 Steps Performed
+Connected sensors to microcontroller
+Collected real-time health data
+Sent data to cloud platform using Wi-Fi module
+Visualized data on dashboard/graphs
+Added alert system for critical values
+📈 Result
+The system continuously tracked key health metrics and displayed real-time insights, enabling early detection of abnormalities and supporting remote care.
